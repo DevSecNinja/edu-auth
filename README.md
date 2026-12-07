@@ -2,12 +2,12 @@
 
 An interactive, **non-technical** web page that helps schools choose the
 right multi-factor authentication (MFA) and Zero Trust guardrails — **per person and per device** —
-and shows a realistic *Good → Better → Best* path instead of an all-or-nothing leap.
+and shows a realistic _Good → Better → Best_ path instead of an all-or-nothing leap.
 
 It directly tackles two objections heard constantly in K-12 / EDU:
 
-- *"We can't do MFA for students — they don't have a phone or can't use one in class."*
-- *"Temporary Access Pass is too much admin work."*
+- _"We can't do MFA for students — they don't have a phone or can't use one in class."_
+- _"Temporary Access Pass is too much admin work."_
 
 ## Who it's for
 
