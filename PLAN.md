@@ -5,7 +5,7 @@ An interactive, customer-facing web page that lets a CIO/IT manager pick a **per
 managed/MAM/unmanaged, 1:1 vs shared) and instantly see a **Good → Better → Best** path up a
 Zero Trust maturity ladder — with concrete, non-technical, actionable steps. It directly answers
 "students can't use a phone" and "TAP is too much admin work," grounded in the Microsoft Learn
-*Passwordless for Students* guidance.
+_Passwordless for Students_ guidance.
 
 ## Format & hosting
 
@@ -34,7 +34,7 @@ Maturity ladder (Zero Trust aligned), 4 rungs:
 - **L3 Best / Gold (Zero Trust)**: phishing-resistant passwordless everywhere; for **Admins** =
   phishing-resistant MFA + PIM + separate cloud-only account + optional PAW ("no excuses").
 
-Single north-star (phishing-resistant) for all personas; only the *in-between* steps differ by
+Single north-star (phishing-resistant) for all personas; only the _in-between_ steps differ by
 device reality.
 
 ### Student passwordless menu (device-bound, phishing-resistant)
@@ -91,5 +91,5 @@ device reality.
 
 ## Source
 
-- Microsoft Learn — *Passwordless for Students (M365 Education)*:
+- Microsoft Learn — _Passwordless for Students (M365 Education)_:
   https://learn.microsoft.com/en-us/microsoft-365/education/guide/1-reference/protect-passwordless-students
