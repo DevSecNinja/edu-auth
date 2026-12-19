@@ -4,10 +4,10 @@ description: APM project for edu-auth
 author: Jean-Paul van Ravensberg
 dependencies:
   apm:
-  - DevSecNinja/ai-toolkit/.apm/instructions/devsecninja-conventions.instructions.md#446c325d4124d71db9746eb45e2af432f3cf3f3c # v0.9.1
-  - DevSecNinja/ai-toolkit/.apm/instructions/untrusted-repositories.instructions.md#v0.9.1
-  - DevSecNinja/ai-toolkit/.apm/instructions/writing-style.instructions.md#v0.9.1
-  - DevSecNinja/ai-toolkit/.apm/skills/renovate-triage-and-merge#v0.9.1
+  - DevSecNinja/ai-toolkit/.apm/instructions/devsecninja-conventions.instructions.md#570b07ea3e9b93d9611179b20e3e80bb2399b48e # v0.12.0
+  - DevSecNinja/ai-toolkit/.apm/instructions/untrusted-repositories.instructions.md#v0.12.0
+  - DevSecNinja/ai-toolkit/.apm/instructions/writing-style.instructions.md#v0.12.0
+  - DevSecNinja/ai-toolkit/.apm/skills/renovate-triage-and-merge#v0.12.0
   mcp: []
 includes: auto
 scripts: {}
