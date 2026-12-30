@@ -43,6 +43,20 @@ A workflow is included at `.github/workflows/pages.yml` that publishes the repos
 
 (Alternatively, enable Pages directly on the root of the branch — the site is a single static file.)
 
+## Development
+
+Tools are pinned in `.mise.toml`. Install them and the Git hooks with:
+
+```sh
+mise install
+mise exec -- lefthook install
+```
+
+The hooks come from `.lefthook/shared.toml`, which config-sync ships from
+[DevSecNinja/.github](https://github.com/DevSecNinja/.github): linters and gitleaks on pre-commit,
+a Conventional Commits check (cocogitto) on commit-msg and a merge conflict check on pre-push.
+Add hooks specific to this repository to `.lefthook.toml`.
+
 ## Source &amp; disclaimer
 
 This is independent enablement material, **not an official Microsoft document**. Always validate

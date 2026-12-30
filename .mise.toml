@@ -15,3 +15,7 @@ shfmt = "3.14.1"
 trivy = "0.76.2"
 zizmor = "1.32.0"
 "pipx:checkov" = "3.4.6"
+
+# Git hooks (.lefthook.toml); cocogitto runs the shared commit-msg check.
+cocogitto = "7.0.0"
+lefthook = "2.3.3"
